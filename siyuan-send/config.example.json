@@ -1,0 +1,9 @@
+{
+  "serverUrl": "http://127.0.0.1:6806",
+  "token": "从思源笔记设置中获取的API Token",
+  "defaultNotebook": "笔记本ID（通过API获取）",
+  "defaultPath": "",
+  "defaultTags": "",
+  "timeout": 30000,
+  "proxy": "代理地址（可选，例如 http://127.0.0.1:7890）"
+}
